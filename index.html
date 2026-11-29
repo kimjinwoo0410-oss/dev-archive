@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DEV ARCHIVE</title>
+  <meta name="description" content="개발 기록과 프로젝트 진행 현황">
+  <meta name="theme-color" content="#0a0d14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' rx='4' transform='rotate(45 16 16)' fill='%238ea2ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="brand" id="brand">◈ <b>DEV</b>ARCHIVE</a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+  <div id="demo-banner" class="demo-banner" hidden>
+    <div class="wrap">데모 모드 — <code>config.js</code>에 Supabase 정보를 넣으면 실제 사이트로 동작합니다. 지금 작성한 내용은 이 브라우저에만 저장돼요.</div>
+  </div>
+  <main id="app" class="wrap"><div class="loading"><span></span></div></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span id="footer-text">DEV ARCHIVE</span>
+      <span class="footer-links" id="footer-links"></span>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
